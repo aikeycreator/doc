@@ -1,4 +1,3 @@
-
 <!doctype html>
 <html lang="en">
 <head>
@@ -180,45 +179,53 @@
     <div class="hero">
       <div class="badge">Private by design</div>
       <h1>SellShot Privacy Policy</h1>
-      <p class="updated">Last updated: May 22, 2026</p>
+      <p class="updated">Last updated: October 27, 2026</p>
     </div>
 
     <div class="summary" aria-label="Privacy summary">
       <div>
-        <strong>No cloud upload</strong>
-        <span>Photo cleanup runs on your iPhone.</span>
+        <strong>On-device photos</strong>
+        <span>Photo cleanup runs on your device.</span>
       </div>
       <div>
         <strong>No account</strong>
         <span>You can use SellShot without signing in.</span>
       </div>
       <div>
-        <strong>No tracking</strong>
-        <span>No ads, tracking SDKs, or cross-app profiling.</span>
+        <strong>No ad tracking</strong>
+        <span>No ads or cross-app advertising profiles.</span>
       </div>
     </div>
 
     <div class="section">
       <h2>Overview</h2>
-      <p>SellShot is an iPhone app for turning product photos into clean listing images. The app is designed to keep the core editing workflow local to your device.</p>
+      <p>SellShot is an app for turning product photos into clean listing images. The app is designed to keep the core editing workflow local to your device.</p>
       <p>SellShot does not require an account, does not upload your photos for background removal or export, and does not track you across apps or websites.</p>
+      <p>SellShot uses Google Analytics for Firebase to understand app usage and improve the editing and export experience. You can turn Usage Analytics off in the app's Settings.</p>
+      <p>Google Analytics for Firebase is introduced in SellShot 1.2.0. Earlier releases did not include it.</p>
     </div>
 
     <div class="section">
       <h2>Information SellShot Processes On Your Device</h2>
-      <p>When you use SellShot, the app may process the following information locally on your iPhone:</p>
+      <p>When you use SellShot, the app may process the following information locally on your device:</p>
       <ul>
         <li>Photos you choose from your photo library or take with the camera.</li>
         <li>Edited product cutouts, masks, previews, backgrounds, shadows, and export settings.</li>
         <li>Local project files, thumbnails, export history, and app preferences.</li>
       </ul>
-      <p>This information is used to provide the app's photo cleanup, editing, export, and history features. It stays in the app's local storage unless you choose to export, save, share, or delete it.</p>
+      <p>This information is used to provide the app's photo cleanup, editing, export, and history features. Photo and project contents remain in the app's storage unless you choose to export, save, share, or delete them, subject to the device-backup behavior described below. Limited usage events, including the selected export format and preset category, are described in the Analytics section.</p>
     </div>
 
     <div class="section">
       <h2>Photos And Cloud Uploads</h2>
       <p>SellShot does not upload your product photos to SellShot servers for background removal, editing, or export.</p>
       <p>If you choose to share an exported image using the iOS share sheet, the destination you select may receive that image. That sharing action is controlled by you and by the selected app or service.</p>
+    </div>
+
+    <div class="section">
+      <h2>Device Backups</h2>
+      <p>Depending on your device and Apple Account settings, iOS may include SellShot's local app data in an Apple-managed device backup, including iCloud Backup. These backups are not sent to SellShot servers, and the SellShot developer does not receive or have access to them.</p>
+      <p>You can review and manage device-backup settings through Apple's device settings. Apple processes and retains backup data under Apple's privacy terms.</p>
     </div>
 
     <div class="section">
@@ -244,9 +251,23 @@
     </div>
 
     <div class="section">
+      <h2>Analytics</h2>
+      <p>When Usage Analytics is enabled, SellShot sends limited app-usage information to Google Analytics for Firebase. We use it to understand which features people use and whether photo import, background removal, and export workflows work as expected.</p>
+      <ul>
+        <li>App launches, sessions, time spent in the app, and predefined screen names.</li>
+        <li>Feature events such as completing onboarding, importing a photo, removing a background, creating an export, or opening the share sheet, with fixed categories such as success or failure, import source, export format, quality, preset, and whether you used the built-in sample. An opened share sheet does not tell us whether or where you shared an image.</li>
+        <li>A generated app-instance identifier, app and operating-system versions, device model, language, and approximate region derived by Google from the network address. SellShot does not request location permission or send GPS coordinates.</li>
+      </ul>
+      <p>We do not send photos, masks, image contents, filenames, file paths, project names, photo metadata, free-form text, email addresses, or an account/user ID to Analytics. The app-instance identifier can associate usage events from the same installation; this data is not described as anonymous.</p>
+      <p>The app disables collection of Apple's advertising and vendor identifiers and disables advertising personalization. We use Analytics for product measurement, not to create cross-app advertising profiles or sell personal information.</p>
+      <p>Usage Analytics is enabled by default. You can turn it off in <strong>Settings &gt; Privacy &gt; Usage Analytics</strong> without losing editing or export features. Turning it off stops further Analytics collection and clears Analytics data stored locally by the app; it does not delete information already sent to Google.</p>
+      <p>Google processes Analytics data on its infrastructure, which may be outside your country. Analytics records are subject to the project's configured retention settings. For more information, see <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a> and <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. Contact us at the address below with privacy questions or requests; because we do not collect your name or account details in Analytics, we may not be able to identify your installation from an email alone.</p>
+    </div>
+
+    <div class="section">
       <h2>Diagnostics</h2>
       <p>SellShot may rely on Apple-provided diagnostics and crash reports made available through App Store Connect or Xcode Organizer. These reports are provided by Apple according to Apple's privacy practices and help identify crashes and reliability issues.</p>
-      <p>SellShot does not use third-party analytics or third-party crash reporting SDKs in the paid MVP described by this policy.</p>
+      <p>SellShot does not include a third-party crash-reporting or performance-monitoring SDK. The Analytics events described above include feature outcomes, but do not include crash logs or error messages.</p>
     </div>
 
     <div class="section">
